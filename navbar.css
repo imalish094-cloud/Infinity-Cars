@@ -1,0 +1,363 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css');
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Poppins:wght@400;500&display=swap');
+
+
+/*------------ this css is for navbar ------------------*/
+ * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      text-decoration: none;
+      list-style: none;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #f4f4f4;
+      background-color: #0b0b0b;
+    }
+
+    html {
+  scroll-behavior: smooth;
+}
+    .infinity {
+  width: 100%;
+  min-height: 100vh; /* page always at least full screen */
+  background-color: #000;
+}
+
+
+/* this is for overall height of page */
+
+/* Navbar */
+   .navbar {
+      width: 100%;
+      background-color: rgba(0, 0, 0, 0.47);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 40px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+   }
+
+    .logo img {
+      height: 47px;
+      cursor: pointer;
+    }
+
+    /* Nav Links */
+
+    .nav-links > ul {
+    display: flex;
+    align-items: center;
+    gap: 35px;   /* spacing between main menu items */
+    }
+
+
+    .nav-links ul li a {
+      color: white;
+      font-size: 18px;
+      font-weight: 500;
+      position: relative;
+      transition: 0.3s ease;
+    }
+
+    /* ....Underline effect....... */
+    .nav-links ul li a::after {
+      content: "";
+      position: absolute;
+      width: 0%;
+      height: 2px;
+      bottom: -5px;
+      left: 0;
+      background: #FFD700;
+      transition: width 0.3s ease;
+    }
+    .nav-links ul li a:hover::after {
+      width: 100%;
+    }
+    .nav-links ul li a:hover {
+      color: #FFD700;
+    }
+
+   
+    /*........ Dropdown menu (SUV, Sedan, Sports, Electric)....... */
+    .dropdown-menu {
+        height: 180px;
+        display: none;
+        position: absolute;
+        top: 30px;
+        left: 0;
+        background: #111;
+        border-radius: 6px;
+        overflow: hidden;
+        box-shadow: 0 2px 7px white;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        min-width: 100px;
+        z-index: 999;
+        /* Animation */
+        opacity: 0;
+        transform: translateY(10px);
+        transition: all 0.3s ease;
+        gap: -5px;   /* 👈 only affects dropdown items */
+     }
+     
+
+#li-drop a {
+  display: block;
+  font-size: 12px;
+  color: white;
+  transition: 0.3s ease;
+  font-weight: 200;
+}
+
+#li-drop a:hover {
+  background: #222;
+  color: white;
+  font-size: 15px;
+}
+    .dropdown {
+      position: relative;
+    }
+    .dropdown-menu.show {
+      display: flex;
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .dropdown-menu li a {
+        display: block;
+        padding: 12px 18px; 
+        color: white;
+        
+        white-space: nowrap;
+        transition: 0.5s ease;
+        }
+
+    .dropdown-menu li a:hover {
+      background: transparent;
+      color: blue;
+    } 
+
+    /* ===== Seller Button ===== */
+.seller-btn {
+  padding: 6px 14px;
+  border-radius: 14px;
+  font-size: 14px;
+  font-weight: 600;
+  color: white;
+  transition: 0.3s ease;
+}
+
+/* Become seller slightly different */
+.seller-btn.become {
+  background: linear-gradient(135deg,#ff4d4d,#ff0000);
+}
+
+
+    /* Nav Actions */
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 46px;
+    }
+    .cart-btn a {
+    font-size: 16px;
+    color: white;
+    background: #547fe4;
+    padding: 5px 13px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    transition: 0.3s ease;
+    }
+    .cart-btn a:hover {
+      color: white;
+      background: #1f3fa1;
+      transform: scale(1.1);
+      box-shadow: 0 3px 8px rgba(0,0,0,0.4);
+    }
+    /* Account button wrapper */
+.account-btn {
+  height: auto;
+  width: auto;
+  display: flex;
+  flex-direction: column;      /* 👈 THIS IS THE KEY */
+  align-items: center;         /* center icon + name */
+  justify-content: center;
+}
+
+/* User icon */
+.account-btn a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.account-btn i {
+  color: white;
+  font-size: 26px;
+  transition: 0.3s ease;
+}
+
+/* Hover effect */
+.account-btn i:hover {
+  transform: scale(1.2);
+  color: #1f3fa1;
+}
+
+/* Username below icon */
+.account-btn span {
+  margin-top: 4px;             /* space below icon */
+  color: white;
+  font-size: 13px;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+      /* Footer Styling */
+.footer {
+  background: #111;
+  color: #ddd;
+  padding: 50px 20px 20px;
+  font-family: Arial, sans-serif;
+}
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* About Section */
+.footer-about h2 {
+  color: #fff;
+  margin-bottom: 15px;
+  font-size: 25px;
+  font-family:'oswald', sans-serif; 
+}
+.footer-about p { 
+      line-height: 1.6; 
+    } 
+/* Locations */
+.footer-location h4,
+.footer-achievements h4,
+.footer-social h4 {
+  color: #fff;
+  margin-bottom: 15px;
+  font-size: 24px;
+  font-family:'oswald', sans-serif; 
+}
+z
+.footer-location p {
+  margin: 8px 0;
+}
+
+.footer-location i {
+  color: #ff4d4d;
+  margin-right: 8px;
+}
+
+/* Achievements */
+.footer-achievements ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-achievements li {
+  margin: 8px 0;
+}
+
+.footer-achievements i {
+  color: gold;
+  margin-right: 8px;
+}
+
+/* Social Links */
+.footer-social p {
+  margin-bottom: 15px;
+}
+
+.social-links a {
+  display: inline-block;
+  margin: 0 8px;
+  font-size: 20px;
+  color: #ddd;
+  transition: 0.3s;
+}
+
+.social-links a:hover {
+  color: #ff4d4d;
+}
+
+/* Footer Bottom */
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  padding-top: 15px;
+  border-top: 1px solid #333;
+  font-size: 14px;
+  color: #aaa;
+}
+
+/* Back to Top Button */
+#backToTop {
+  display: none;
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  z-index: 100;
+  background: #ff4d4d;
+  color: #fff;
+  border: none;
+  padding: 12px 15px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 18px;
+  transition: background 0.3s;
+}
+
+#backToTop:hover {
+  background: #e60000;
+}
+
+#backToTop i {
+  margin: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .nav-links > ul {
+    gap: 20px;
+  }
+  .footer-container {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    padding: 20px;
+  }
+  .nav-links > ul {
+    flex-direction: column;
+    gap: 15px;
+  }
+ 
+}
+
+@media (max-width: 480px) {
+  .nav-actions {
+    flex-direction: column;
+    gap: 10px;
+  }
+} 

@@ -1,0 +1,39 @@
+body {
+  background:#000;
+  color:#fff;
+  font-family:Segoe UI, Arial;
+}
+
+.order-box {
+  max-width:520px;
+  margin:80px auto;
+  background:#111;
+  padding:25px;
+  border-radius:16px;
+  text-align:center;
+}
+
+.order-box img {
+  width:100%;
+  border-radius:12px;
+}
+
+.meta {
+  color:#aaa;
+  margin-bottom:10px;
+}
+
+h2 {
+  color:#e10600;
+}
+
+button {
+  width:100%;
+  padding:14px;
+  background:linear-gradient(90deg,#b30000,#ff0000);
+  border:none;
+  border-radius:10px;
+  color:white;
+  font-size:16px;
+  cursor:pointer;
+}
